@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => '10up/jobber',
-        'pretty_version' => '1.0.0',
-        'version' => '1.0.0.0',
-        'reference' => '8e68f39dfa2d03ad32cd1b383b8afee8bb445f4d',
+        'pretty_version' => '1.1.0',
+        'version' => '1.1.0.0',
+        'reference' => 'b3f0d89f12290e691438df2ee42097cf3f11a340',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         '10up/jobber' => array(
-            'pretty_version' => '1.0.0',
-            'version' => '1.0.0.0',
-            'reference' => '8e68f39dfa2d03ad32cd1b383b8afee8bb445f4d',
+            'pretty_version' => '1.1.0',
+            'version' => '1.1.0.0',
+            'reference' => 'b3f0d89f12290e691438df2ee42097cf3f11a340',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

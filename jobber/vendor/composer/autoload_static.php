@@ -11,11 +11,11 @@ class ComposerStaticInitc41cadda4a4ebb00abc56658ba7e6484
     );
 
     public static $prefixLengthsPsr4 = array (
-        'J' => 
+        'J' =>
         array (
             'Jobber\\' => 7,
         ),
-        'H' => 
+        'H' =>
         array (
             'HaydenPierce\\ClassFinder\\UnitTest\\' => 34,
             'HaydenPierce\\ClassFinder\\' => 25,
@@ -23,15 +23,15 @@ class ComposerStaticInitc41cadda4a4ebb00abc56658ba7e6484
     );
 
     public static $prefixDirsPsr4 = array (
-        'Jobber\\' => 
+        'Jobber\\' =>
         array (
             0 => __DIR__ . '/../..' . '/includes/classes',
         ),
-        'HaydenPierce\\ClassFinder\\UnitTest\\' => 
+        'HaydenPierce\\ClassFinder\\UnitTest\\' =>
         array (
             0 => __DIR__ . '/..' . '/haydenpierce/class-finder/test/unit',
         ),
-        'HaydenPierce\\ClassFinder\\' => 
+        'HaydenPierce\\ClassFinder\\' =>
         array (
             0 => __DIR__ . '/..' . '/haydenpierce/class-finder/src',
         ),
